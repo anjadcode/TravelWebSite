@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TravelMate</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+
+<body>
+    <!-- Decorative background shape -->
+    <div class="quarter-circle-bg" aria-hidden="true"></div>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light mt-4" aria-label="Main navigation">
+            <div class="container">
+                <a href="#" class="navbar-brand d-flex align-items-center">
+                    <img src="assets/img/Logo.svg" alt="Jadoo logo" height="40">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto ps-lg-5">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link active" aria-current="page">Destinations</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">Hotels</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">Flight</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#" class="nav-link">Bookings</a>
+                        </li>
+                    </ul>
+                    <div class="login-signup d-flex align-items-center ms-lg-5 mt-3 mt-lg-0">
+                        <a href="#" class="me-2 text-decoration-none">Login</a>
+                        <a href="#" class="btn btn-outline-warning signup-btn d-flex align-items-center text-nowrap ms-3">
+                            Sign up <i class="bi bi-send ms-2" aria-hidden="true"></i>
+                        </a>
+                        <div class="dropdown ms-3">
+                            <button class="btn dropdown-toggle" type="button" id="dropdownMenuButton"
+                                data-bs-toggle="dropdown" aria-expanded="false" aria-label="Select language">
+                                <i class="bi bi-translate" aria-hidden="true"></i>
+                            </button>
+                            <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                                <li><a class="dropdown-item" href="#">English</a></li>
+                                <li><a class="dropdown-item" href="#">Bahasa Indonesia</a></li>
+                                <li><a class="dropdown-item" href="#">Melayu</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero section-space" aria-label="Hero">
+            <div class="container position-relative">
+                <div class="row align-items-center">
+                    <div class="col-md-6 mb-5 mb-md-0">
+                        <p class="text-uppercase fw-bold mb-2 text-red">Best Destinations around the world</p>
+                        <h1 class="display-4 fw-bold mb-3" style="font-family: 'Volkhov', serif;">
+                            Travel, enjoy and live a new and full life
+                        </h1>
+                        <p class="mb-4 text-secondary">
+                            Built Wicket longer admire do barton vanity itself do in it. Preferred to sportsmen it engrossed
+                            listening. Park gate sell they west hard for the.
+                        </p>
+                        <div class="d-flex align-items-center">
+                            <a href="#" class="btn btn-warning btn-lg rounded-3 text-white"
+                                style="font-family: 'Google Sans', sans-serif; font-weight: 400; font-size: 18px;">Find
+                                out more</a>
+                            <a href="#" class="d-flex align-items-center text-decoration-none ms-4" aria-label="Play Demo">
+                                <span
+                                    class="d-inline-flex align-items-center justify-content-center rounded-circle bg-danger shadow me-2"
+                                    style="width: 40px; height: 40px;">
+                                    <i class="bi bi-play-fill text-white fs-4" aria-hidden="true"></i>
+                                </span>
+                                <span class="text-secondary">Play Demo</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <img src="assets/img/tralever1.png" alt="Travel illustration" class="img-fluid"
+                            style="transform: scale(1.3); display: block; margin: 0 auto;">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Category Section -->
+        <section class="category section-space" aria-labelledby="category-title">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center my-5">
+                        <p class="text-uppercase fw-semibold mb-3 text-secondary"
+                            style="font-family: 'Poppins', sans-serif;">Category</p>
+                        <h1 id="category-title" class="display-5 fw-bold" style="font-family: 'Volkhof', serif;">We Offer Best Service</h1>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-6 col-md-4 col-lg-3 d-flex">
+                        <article class="card h-100 w-100 text-center border-0 rounded-5 shadow-sm d-flex flex-column" aria-label="Calculate Weather">
+                            <div class="card-body d-flex flex-column align-items-center justify-content-center py-4 px-3">
+                                <div class="d-inline-flex align-items-center justify-content-center mb-3 mt-2"
+                                    style="width:56px;height:56px;">
+                                    <img src="assets/img/satellite.png" alt="" width="80" height="80" style="object-fit:contain;">
+                                </div>
+                                <h2 class="card-title mb-2 mt-2 h5" style="white-space: nowrap;">Calculate Weather</h2>
+                                <p class="card-subtitle text-muted small mt-2 mb-2">Lorem ipsum dolor sit amet
+                                    consectetur adipisicing elit.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 d-flex">
+                        <article class="card h-100 w-100 text-center border-0 rounded-5 shadow-sm d-flex flex-column" aria-label="Best Flights">
+                            <div class="card-body d-flex flex-column align-items-center justify-content-center py-4 px-3">
+                                <div class="d-inline-flex align-items-center justify-content-center mb-3 mt-2"
+                                    style="width:56px;height:56px;">
+                                    <img src="assets/img/plane.png" alt="" width="80" height="80" style="object-fit:contain;">
+                                </div>
+                                <h2 class="card-title mb-2 mt-2 h5">Best Flights</h2>
+                                <p class="card-subtitle text-muted small mt-2 mb-2">Lorem ipsum dolor sit amet
+                                    consectetur adipisicing elit.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 d-flex">
+                        <article class="card h-100 w-100 text-center border-0 rounded-5 shadow-sm d-flex flex-column" aria-label="Local Events">
+                            <div class="card-body d-flex flex-column align-items-center justify-content-center py-4 px-3">
+                                <div class="d-inline-flex align-items-center justify-content-center mb-3 mt-2"
+                                    style="width:56px;height:56px;">
+                                    <img src="assets/img/mic.png" alt="" width="80" height="80" style="object-fit:contain;">
+                                </div>
+                                <h2 class="card-title mb-2 mt-2 h5">Local Events</h2>
+                                <p class="card-subtitle text-muted small mt-2 mb-2">Lorem ipsum dolor sit amet
+                                    consectetur adipisicing elit.</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 d-flex">
+                        <article class="card h-100 w-100 text-center border-0 rounded-5 shadow-sm d-flex flex-column" aria-label="Customization">
+                            <div class="card-body d-flex flex-column align-items-center justify-content-center py-4 px-3">
+                                <div class="d-inline-flex align-items-center justify-content-center mb-3 mt-2"
+                                    style="width:56px;height:56px;">
+                                    <img src="assets/img/gear.png" alt="" width="80" height="80" style="object-fit:contain;">
+                                </div>
+                                <h2 class="card-title mb-2 mt-2 h5">Customization</h2>
+                                <p class="card-subtitle text-muted small mt-2 mb-2">Lorem ipsum dolor sit amet
+                                    consectetur adipisicing elit.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top Selling Section -->
+        <section class="top-selling section-space" aria-labelledby="top-selling-title">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center my-5">
+                        <p class="text-uppercase fw-semibold text-secondary mb-3"
+                            style="font-family: 'Poppins', sans-serif;">Top Selling</p>
+                        <h1 id="top-selling-title" class="display-5 fw-bold" style="font-family: 'Volkhof', serif;">Top Destinations</h1>
+                    </div>
+                </div>
+                <div class="row g-4 my-5">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="trip-card card border-0 shadow-sm rounded-4 overflow-hidden h-100" aria-label="Rome, Italy">
+                            <img src="assets/img/topsell1.jpg" alt="Rome, Italy" class="img-fluid">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between">
+                                    <h2 class="mb-1 h6">Rome, Italy</h2>
+                                    <span class="text-muted fw-semibold">$5.42k</span>
+                                </div>
+                                <div class="text-muted small d-flex align-items-center mt-1">
+                                    <i class="bi bi-send me-2" aria-hidden="true"></i> 10 Days Trip
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="trip-card card border-0 shadow-sm rounded-4 overflow-hidden h-100" aria-label="London, UK">
+                            <img src="assets/img/topsell2.jpg" alt="London, UK" class="img-fluid">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between">
+                                    <h2 class="mb-1 h6">London, UK</h2>
+                                    <span class="text-muted fw-semibold">$4.2k</span>
+                                </div>
+                                <div class="text-muted small d-flex align-items-center mt-1">
+                                    <i class="bi bi-send me-2" aria-hidden="true"></i> 12 Days Trip
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="trip-card card border-0 shadow-sm rounded-4 overflow-hidden h-100" aria-label="Full Europe">
+                            <img src="assets/img/topsell3.jpg" alt="Full Europe" class="img-fluid">
+                            <div class="card-body">
+                                <div class="d-flex justify-content-between">
+                                    <h2 class="mb-1 h6">Full Europe</h2>
+                                    <span class="text-muted fw-semibold">$15k</span>
+                                </div>
+                                <div class="text-muted small d-flex align-items-center mt-1">
+                                    <i class="bi bi-send me-2" aria-hidden="true"></i> 28 Days Trip
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking Section -->
+        <section class="booking section-space" aria-labelledby="booking-title">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-start my-5">
+                        <p class="text-uppercase fw-semibold text-secondary mb-3"
+                            style="font-family: 'Poppins', sans-serif;">Easy and Fast</p>
+                        <h1 id="booking-title" class="display-5 fw-bold" style="font-family: 'Volkhof', serif;">
+                            Book Your Next Trip <span class="visually-hidden">-</span><br>In 3 Easy Steps
+                        </h1>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-12 col-lg-6">
+                        <ol class="d-flex flex-column gap-4 list-unstyled mb-0" aria-label="Booking steps">
+                            <li class="d-flex align-items-center">
+                                <div class="flex-shrink-0">
+                                    <span class="d-flex align-items-center justify-content-center rounded-3"
+                                        style="width: 48px; height: 48px; background-color: #FFD600;">
+                                        <i class="bi bi-map" style="font-size: 1.5rem; color: #fff;" aria-hidden="true"></i>
+                                    </span>
+                                </div>
+                                <div class="ms-3 flex-grow-1">
+                                    <h3 class="text-muted mb-1 h6"
+                                        style="line-height: 1.2; font-family: 'Poppins', sans-serif; font-weight: bold; font-size: 16px;">
+                                        Choose Destination</h3>
+                                    <p class="text-muted mb-0"
+                                        style="font-family: 'Poppins', sans-serif; font-size: 16px;">
+                                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-center">
+                                <div class="flex-shrink-0">
+                                    <span class="d-flex align-items-center justify-content-center rounded-3"
+                                        style="width: 48px; height: 48px; background-color: #ec571c;">
+                                        <i class="bi bi-credit-card" style="font-size: 1.5rem; color: #fff;" aria-hidden="true"></i>
+                                    </span>
+                                </div>
+                                <div class="ms-3 flex-grow-1">
+                                    <h3 class="text-muted mb-1 h6"
+                                        style="line-height: 1.2; font-family: 'Poppins', sans-serif; font-weight: bold; font-size: 16px;">
+                                        Make Payment</h3>
+                                    <p class="text-muted mb-0"
+                                        style="font-family: 'Poppins', sans-serif; font-size: 16px;">
+                                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-center">
+                                <div class="flex-shrink-0">
+                                    <span class="d-flex align-items-center justify-content-center rounded-3"
+                                        style="width: 48px; height: 48px; background-color: #0044ff;">
+                                        <i class="bi bi-airplane" style="font-size: 1.5rem; color: #fff;" aria-hidden="true"></i>
+                                    </span>
+                                </div>
+                                <div class="ms-3 flex-grow-1">
+                                    <h3 class="text-muted mb-1 h6"
+                                        style="line-height: 1.2; font-family: 'Poppins', sans-serif; font-weight: bold; font-size: 16px;">
+                                        Reach Airport on Selected Date</h3>
+                                    <p class="text-muted mb-0"
+                                        style="font-family: 'Poppins', sans-serif; font-size: 16px;">
+                                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quos.
+                                    </p>
+                                </div>
+                            </li>
+                        </ol>
+                    </div>
+                    <div class="col-12 col-lg-6 d-flex justify-content-center align-items-center" style="position: relative;">
+                        <div class="card border-0 shadow-lg"
+                            style="max-width: 320px; width: 100%; position: relative; overflow: visible; margin-top: -60px; z-index: 2; border-radius: 20px;">
+                            <div class="card-body pt-0">
+                                <div class="mb-3 d-flex justify-content-start">
+                                    <img src="assets/img/trip-to-greece.jpg" alt="Trip to Greece" class="img-fluid"
+                                        style="width: 100%; padding-top: 5px; border-radius: 20px; object-fit: cover; max-height: 180px;">
+                                </div>
+                                <div style="padding-left: 1rem;">
+                                    <h4 class="my-2 fw-medium h6"
+                                        style="font-family: 'Poppins', sans-serif; font-size: 18px;">Trip to Greece</h4>
+                                    <p class="mb-2 text-secondary"
+                                        style="font-size: 16px; font-family: 'Poppins', sans-serif;">14-29 June | by
+                                        Robbin Joseph</p>
+                                    <div class="d-flex gap-2 mb-4" aria-label="Trip features">
+                                        <span class="d-flex align-items-center justify-content-center rounded-circle"
+                                            style="width: 32px; height: 32px; background-color: #e0e0e0;">
+                                            <i class="bi bi-send" style="color: #6c757d; font-size: 1rem;" aria-hidden="true"></i>
+                                        </span>
+                                        <span class="d-flex align-items-center justify-content-center rounded-circle"
+                                            style="width: 32px; height: 32px; background-color: #e0e0e0;">
+                                            <i class="bi bi-translate" style="color: #6c757d; font-size: 1rem;" aria-hidden="true"></i>
+                                        </span>
+                                        <span class="d-flex align-items-center justify-content-center rounded-circle"
+                                            style="width: 32px; height: 32px; background-color: #e0e0e0;">
+                                            <i class="bi bi-airplane" style="color: #6c757d; font-size: 1rem;" aria-hidden="true"></i>
+                                        </span>
+                                    </div>
+                                    <div class="d-flex align-items-center">
+                                        <span class="d-flex align-items-center justify-content-center rounded-circle me-2"
+                                            style="width: 32px; height: 32px; background-color: #e0e0e0;">
+                                            <i class="bi bi-map" style="color: #6c757d; font-size: 1rem;" aria-hidden="true"></i>
+                                        </span>
+                                        <span class="mb-0 me-auto text-secondary"
+                                            style="font-size: 16px; font-family: 'Poppins', sans-serif;">24 People going
+                                        </span>
+                                        <i class="bi bi-heart ms-2"
+                                            style="color: #889cdf; font-size: 1.1rem; width: 32px; height: 32px; display: flex; align-items: center; justify-content: center;" aria-hidden="true"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonial Section -->
+        <section class="testimonial section-space" aria-labelledby="testimonial-title">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 col-lg-6">
+                        <div class="text-start my-5">
+                            <p class="text-uppercase fw-semibold text-secondary mb-3"
+                                style="font-family: 'Poppins', sans-serif;">Testimonials</p>
+                            <h1 id="testimonial-title" class="display-5 fw-bold" style="font-family: 'Volkhof', serif;">
+                                What People Say <span class="visually-hidden">-</span><br>About Us.
+                            </h1>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-6">
+                        <div class="my-5">
+                            <div id="testimonialCarousel" class="carousel slide shadow-lg rounded-pill"
+                                data-bs-ride="carousel" style="max-width: 400px; margin: 0 auto;">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                        <div class="card shadow-sm border-0 rounded-4 p-4">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <img src="assets/img/alex.jpg" alt="Alex Carter" class="rounded-circle me-3"
+                                                    style="width:56px; height:56px; object-fit:cover;">
+                                                <div>
+                                                    <h3 class="mb-0 fw-bold h6">Alex Carter</h3>
+                                                    <small class="text-muted">Traveler</small>
+                                                </div>
+                                            </div>
+                                            <p class="mb-3" style="font-size: 1rem; font-family: 'Poppins', sans-serif;">
+                                                "This platform made my trip planning so easy! The recommendations were spot
+                                                on and the booking process was seamless."
+                                            </p>
+                                            <div aria-label="4 out of 5 stars">
+                                                <i class="bi bi-star-fill text-warning" aria-hidden="true"></i>
+                                                <i class="bi bi-star-fill text-warning" aria-hidden="true"></i>
+                                                <i class="bi bi-star-fill text-warning" aria-hidden="true"></i>
+                                                <i class="bi bi-star-fill text-warning" aria-hidden="true"></i>
+                                                <i class="bi bi-star text-warning" aria-hidden="true"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <div class="card shadow-sm border-0 rounded-4 p-4">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <img src="assets/img/christ.jpg" alt="Christ Mahan" class="rounded-circle me-3"
+                                                    style="width:56px; height:56px; object-fit:cover;">
+                                                <div>
+                                                    <h3 class="mb-0 fw-bold h6">Christ Mahan</h3>
+                                                    <small class="text-muted">Adventurer</small>
+                                                </div>
+                                            </div>
+                                            <p class="mb-3" style="font-size: 1rem; font-family: 'Poppins', sans-serif;">
+                                                "I loved the personalized suggestions and the customer support was
+                                                fantastic. Highly recommend to all travelers!"
+                                            </p>
+                                            <div aria-label="5 out of 5 stars">
+                                                <i class="bi bi-star-fill text-warning" aria-hidden="true"></i>
+                                                <i class="bi bi-star-fill text-warning" aria-hidden="true"></i>
+                                                <i class="bi bi-star-fill text-warning" aria-hidden="true"></i>
+                                                <i class="bi bi-star-fill text-warning" aria-hidden="true"></i>
+                                                <i class="bi bi-star-fill text-warning" aria-hidden="true"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                        <div class="card shadow-sm border-0 rounded-4 p-4">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <img src="assets/img/hipp.jpg" alt="Hipp Malon" class="rounded-circle me-3"
+                                                    style="width:56px; height:56px; object-fit:cover;">
+                                                <div>
+                                                    <h3 class="mb-0 fw-bold h6">Hipp Malon</h3>
+                                                    <small class="text-muted">Blogger</small>
+                                                </div>
+                                            </div>
+                                            <p class="mb-3" style="font-size: 1rem; font-family: 'Poppins', sans-serif;">
+                                                "A wonderful experience from start to finish. The interface is user-friendly
+                                                and the deals are unbeatable!"
+                                            </p>
+                                            <div aria-label="4.5 out of 5 stars">
+                                                <i class="bi bi-star-fill text-warning" aria-hidden="true"></i>
+                                                <i class="bi bi-star-fill text-warning" aria-hidden="true"></i>
+                                                <i class="bi bi-star-fill text-warning" aria-hidden="true"></i>
+                                                <i class="bi bi-star-fill text-warning" aria-hidden="true"></i>
+                                                <i class="bi bi-star-half text-warning" aria-hidden="true"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel"
+                                    data-bs-slide="prev" style="top: 40%; left: -40px; width: 32px; height: 32px;">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"
+                                        style="background-color: #e0e0e0; border-radius: 50%;"></span>
+                                    <span class="visually-hidden">Previous</span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel"
+                                    data-bs-slide="next" style="top: 50%; right: -40px; width: 32px; height: 32px;">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"
+                                        style="background-color: #e0e0e0; border-radius: 50%;"></span>
+                                    <span class="visually-hidden">Next</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row" aria-label="Partner logos">
+                    <div class="col-12">
+                        <div class="d-flex justify-content-between align-items-center gap-2 flex-wrap">
+                            <figure class="card border-0 shadow-sm rounded-4 d-flex align-items-center justify-content-center m-0"
+                                style="width: 180px; height: 80px; padding: 0;">
+                                <img src="assets/img/logo1.png" alt="Partner Logo 1"
+                                    style="width: 100%; height: 100%; object-fit: cover; border-radius: 16px;">
+                            </figure>
+                            <figure class="card border-0 shadow-sm rounded-4 d-flex align-items-center justify-content-center m-0"
+                                style="width: 180px; height: 80px; padding: 0;">
+                                <img src="assets/img/logo2.png" alt="Partner Logo 2"
+                                    style="width: 100%; height: 100%; object-fit: cover; border-radius: 16px;">
+                            </figure>
+                            <figure class="card border-0 shadow-sm rounded-4 d-flex align-items-center justify-content-center m-0"
+                                style="width: 180px; height: 80px; padding: 0;">
+                                <img src="assets/img/logo3.png" alt="Partner Logo 3"
+                                    style="width: 100%; height: 100%; object-fit: cover; border-radius: 16px;">
+                            </figure>
+                            <figure class="card border-0 shadow-sm rounded-4 d-flex align-items-center justify-content-center m-0"
+                                style="width: 180px; height: 80px; padding: 0;">
+                                <img src="assets/img/logo4.png" alt="Partner Logo 4"
+                                    style="width: 100%; height: 100%; object-fit: cover; border-radius: 16px;">
+                            </figure>
+                            <figure class="card border-0 shadow-sm rounded-4 d-flex align-items-center justify-content-center m-0"
+                                style="width: 180px; height: 80px; padding: 0;">
+                                <img src="assets/img/logo5.png" alt="Partner Logo 5"
+                                    style="width: 100%; height: 100%; object-fit: cover; border-radius: 16px;">
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subscription Section -->
+        <section class="subscription-section py-5 section-space"
+            style="background: #f6f3ff; border-radius: 40px; margin: 0 0 40px 0; position: relative; overflow: hidden;"
+            aria-labelledby="subscribe-title">
+            <svg width="100%" height="100%" style="position: absolute; left: 0; top: 0; z-index: 0; pointer-events: none;"
+                xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                <circle cx="120" cy="120" r="100" fill="none" stroke="#e5d8fa" stroke-width="2" />
+                <circle cx="200" cy="200" r="160" fill="none" stroke="#e5d8fa" stroke-width="2" />
+                <circle cx="400" cy="80" r="80" fill="none" stroke="#e5d8fa" stroke-width="2" />
+            </svg>
+            <div class="container position-relative" style="z-index: 1;">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 text-center">
+                        <h2 id="subscribe-title" class="fw-bold mb-4" style="color: #4f4c6b; font-size: 1.6rem;">
+                            Subscribe to get information, latest news and other interesting offers about Jadoo
+                        </h2>
+                        <form class="d-flex justify-content-center align-items-center flex-wrap gap-2"
+                            style="max-width: 500px; margin: 0 auto;" autocomplete="off" aria-label="Subscribe to newsletter">
+                            <div class="input-group"
+                                style="background: #fff; border-radius: 12px; box-shadow: 0 2px 12px rgba(80, 60, 180, 0.04); overflow: hidden;">
+                                <span class="input-group-text bg-white border-0" style="padding-left: 16px;">
+                                    <svg width="20" height="20" fill="none" stroke="#bdbdbd" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true">
+                                        <rect x="2" y="5" width="20" height="14" rx="4" />
+                                        <path d="M2 7l10 6 10-6" />
+                                    </svg>
+                                </span>
+                                <input type="email" class="form-control border-0" placeholder="Your email"
+                                    aria-label="Your email" required
+                                    style="background: #fff; min-width: 220px; font-size: 1rem; box-shadow: none;">
+                            </div>
+                            <button type="submit" class="btn"
+                                style="background: linear-gradient(90deg, #ff946d 0%, #ff7d68 100%); color: #fff; border-radius: 8px; min-width: 120px; font-weight: 500; font-size: 1rem; box-shadow: 0 2px 8px rgba(255, 125, 104, 0.12);">
+                                Subscribe
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <button type="button" aria-label="Send"
+                style="position: absolute; top: 18px; right: 18px; background: #7b47fc; border: none; border-radius: 50%; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(123,71,252,0.18); z-index: 2;">
+                <svg width="24" height="24" fill="none" viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="12" cy="12" r="12" fill="none" />
+                    <path d="M4 12l16-6-6 16-2.5-7.5L4 12z" fill="#fff" />
+                </svg>
+            </button>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="pt-5 pb-4" style="background: #ffffff; border-radius: 40px 40px 0 0; color: #4f4c6b;">
+        <div class="container">
+            <div class="row gy-4 align-items-center justify-content-between">
+                <div class="col-12 col-md-4 d-flex flex-column align-items-md-start align-items-center text-md-start text-center mb-4 mb-md-0">
+                    <a href="/" class="d-inline-flex align-items-center mb-3 text-decoration-none">
+                        <img src="assets/img/Logo.svg" alt="Jadoo Logo" height="40">
+                    </a>
+                    <p class="mt-2" style="font-size: 1rem; color: #6c6a7a; max-width: 320px;">
+                        Book your next adventure with Jadoo. Discover, plan, and enjoy seamless travel experiences.
+                    </p>
+                </div>
+                <nav class="col-12 col-md-6" aria-label="Footer navigation">
+                    <div class="row g-0">
+                        <div class="col-12 col-sm-4 mb-4 mb-sm-0 d-flex flex-column align-items-sm-start align-items-center text-sm-start text-center">
+                            <h2 class="fw-bold mb-3 h6" style="color: #4f4c6b; font-family: 'Poppins', sans-serif;">Company</h2>
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-2"><a href="#" class="text-decoration-none" style="color: #6c6a7a;">About</a></li>
+                                <li class="mb-2"><a href="#" class="text-decoration-none" style="color: #6c6a7a;">Careers</a></li>
+                                <li><a href="#" class="text-decoration-none" style="color: #6c6a7a;">Mobile</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-12 col-sm-4 mb-4 mb-sm-0 d-flex flex-column align-items-sm-start align-items-center text-sm-start text-center">
+                            <h2 class="fw-bold mb-3 h6" style="color: #4f4c6b; font-family: 'Poppins', sans-serif;">Contact</h2>
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-2"><a href="#" class="text-decoration-none" style="color: #6c6a7a;">Help/FAQ</a></li>
+                                <li class="mb-2"><a href="#" class="text-decoration-none" style="color: #6c6a7a;">Press</a></li>
+                                <li><a href="#" class="text-decoration-none" style="color: #6c6a7a;">Affiliates</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-12 col-sm-4 d-flex flex-column align-items-sm-start align-items-center text-sm-start text-center">
+                            <h2 class="fw-bold mb-3 h6" style="color: #4f4c6b; font-family: 'Poppins', sans-serif;">More</h2>
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-2"><a href="#" class="text-decoration-none" style="color: #6c6a7a;">Terms &amp; Conditions</a></li>
+                                <li class="mb-2"><a href="#" class="text-decoration-none" style="color: #6c6a7a;">Privacy Policy</a></li>
+                                <li><a href="#" class="text-decoration-none" style="color: #6c6a7a;">Cookie Policy</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </nav>
+                <div class="col-12 col-md-2 d-flex flex-column align-items-md-end align-items-center text-md-end text-center mt-4 mt-md-0">
+                    <div class="d-flex gap-3 justify-content-md-end justify-content-center">
+                        <a href="#" aria-label="Facebook" class="d-inline-flex align-items-center justify-content-center rounded-circle"
+                            style="width: 36px; height: 36px; background: #fff; box-shadow: 0 2px 8px rgba(80,60,180,0.06); color: var(--primary-color);">
+                            <i class="bi bi-facebook" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="d-inline-flex align-items-center justify-content-center rounded-circle"
+                            style="width: 36px; height: 36px; background: #fff; box-shadow: 0 2px 8px rgba(80,60,180,0.06); color: var(--primary-color);">
+                            <i class="bi bi-instagram" aria-hidden="true"></i>
+                        </a>
+                        <a href="#" aria-label="Twitter" class="d-inline-flex align-items-center justify-content-center rounded-circle"
+                            style="width: 36px; height: 36px; background: #fff; box-shadow: 0 2px 8px rgba(80,60,180,0.06); color: var(--primary-color);">
+                            <i class="bi bi-twitter" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4" style="border-color: #e5d8fa;">
+            <div class="row">
+                <div class="col text-center">
+                    <small style="color: #6c6a7a; font-size: 0.95rem;">
+                        &copy; <span id="year"></span> Jadoo. All rights reserved.
+                    </small>
+                </div>
+            </div>
+        </div>
+        <script>
+            // Set current year in footer
+            document.addEventListener('DOMContentLoaded', function() {
+                var yearSpan = document.getElementById('year');
+                if (yearSpan) yearSpan.textContent = new Date().getFullYear();
+            });
+        </script>
+    </footer>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous">
+    </script>
+</body>
+</html>

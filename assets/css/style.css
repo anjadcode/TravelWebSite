@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap');
+
+:root {
+    --primary-color: #F66F4D;
+    max-width: 80%;
+    margin: 0 auto;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+a {
+    color: #000 !important;
+}
+
+/* my variable */
+.text-red {
+    color: var(--primary-color);
+}
+
+.bg-red {
+    background-color: var(--primary-color);
+}
+
+/* space section */
+.section-space {
+    margin-top: 8rem !important;
+    margin-bottom: 8rem !important;
+}
+
+/* navvbar */
+.navbar-nav .nav-link,
+.navbar-nav .nav-link.active {
+    color: #000 !important;
+    font-size: 14px !important;
+}
+
+.nav-item {
+    margin: 0 5px;
+}
+
+/* custom button */
+.signup-btn {
+    font-size: 14px !important;
+    border-color: #000 !important;
+    border-radius: 5px !important;
+    padding: 5px 10px !important;
+}
+
+.signup-btn:hover {
+    background-color: #000 !important;
+    color: #fff !important;
+}
+
+/* custom style login-signup */
+.login-signup {
+    font-size: 14px !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+/* hero style */
+/* css from hero are only using css from bs5 */
+
+/* Circle Shape */
+.quarter-circle-bg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 400px;
+    /* Adjust size as needed */
+    height: 400px;
+    /* Adjust size as needed */
+    background: var(--primary-color, #F66F4D);
+    /* Use your primary color */
+    border-bottom-left-radius: 100%;
+    z-index: 0;
+    pointer-events: none;
+    /* Allows clicks through the shape */
+    opacity: 0.5;
+}
+
+/* Make sure the parent is positioned relative */
+.navbar-section,
+.hero {
+    position: relative;
+    z-index: 1;
+}
+
+/* top selling section */
+/* assets/css/style.css */
+.trip-card {
+    border-radius: 20px;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.trip-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .08);
+}
+
+.trip-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.trip-card .card-body {
+    padding: 16px 18px;
+}
+
+/* testimonial section */
+/* Make carousel controls vertical and center them */
+#testimonialCarousel .carousel-control-prev,
+#testimonialCarousel .carousel-control-next {
+    position: absolute;
+    background: none;
+    border: none;
+}
+
+#testimonialCarousel .carousel-control-prev {
+    top: 40%;
+    left: -40px;
+}
+
+#testimonialCarousel .carousel-control-next {
+    top: 50%;
+    right: -40px;
+}
+
+@media (max-width: 576px) {
+    #testimonialCarousel {
+        max-width: 100%;
+    }
+
+    #testimonialCarousel .carousel-control-prev,
+    #testimonialCarousel .carousel-control-next {
+        left: 0 !important;
+        right: 0 !important;
+        top: auto !important;
+        bottom: -40px !important;
+    }
+}
